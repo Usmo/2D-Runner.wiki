@@ -10,6 +10,6 @@ Tässä oletetaan, että git bash tai vastaava ohjelma on asennettu, ssh-avaimet
 2. Anna Asmolle github accounttisi email, jotta sinut voidaan lisätä as collaborator
 3. Avaa git bash valitsemaasi kansioon projektia varten
 4. Anna komento: 
-git clone ssh git@github.com:Usmo/2D-Runner.git  HUOM KOPIO SSH-LINKKI ÄLÄ HTTP:tä!!
+git clone ssh git@github.com:Usmo/2D-Runner.git  **HUOM KOPIO SSH-LINKKI ÄLÄ HTTP:tä!!**
 5. Hae unity hubissa Open project-nappulalla kyseinen projektikansio. Unity luultavasti avaa kyseisen projektin automaattisesti ja hetken aikaa latailee kaikki tarvittavat kirjastot ja paketit.
 6. Ready to gouuu!
