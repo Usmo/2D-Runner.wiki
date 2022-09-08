@@ -17,7 +17,22 @@ git clone ssh git@github.com:Usmo/2D-Runner.git  **HUOM KOPIO SSH-LINKKI ÄLÄ H
 Esimerkkiprojekti löytyy unity hubista: klikkaa "New Project" ja valitse 2D Platformer Microgame
 
 Wow:
-TODO
+!Meijän Dailyt tarkottaa kaks kertaa viikossa!
+Käytetäänkö scrumia? Dailyt, sprintit, sprint reviews, sprintin kesto?
+- jos käytössä sprint, mikä max määrä issueita per hlö sprintin aikana.
+- tärkeet päätökset porukalla. democracy. Jos tasan tehdään coin flip.
+- Mielellään kaksi dailyä viikon aikana. Voi olla joskus kolme. Alustavasti 19:30 maanantaisin ja torstaisin. 16.9 jälkeen 9:30 keskiviikkoisin, sunnuntaisin klo 18. Dailyt käydään discordin voicechatin välityksellä ja tehdään Slackiin yhteenveto dailystä Bothan ohjeiden mukaan.
+- 2 viikon sprintit. Sprint review, sprintin jälkeen keskiviikkoisin dailyn jälkeen 9:30->
+- Päätö democracy tasan niin sitten coin flip.
+- Featurebranchit nimetään issuenumeroiden mukaan. Merget rebase tyylillä. Katso https://www.atlassian.com/git/tutorials/merging-vs-rebasing
 
 Dod:
-TODO
+Mikä on meidän mielestä valmis issue? Onko unit testit tehty? Koodikatselmointi? Testaako joku muu? Onko koodi dokumentoitu hyvin? Meneekö testit läpi?
+- Unit testit luotu featurelle
+- Koodi on tarkastettu toisen toimesta
+- Koodin metodit on jotenkin dokumentoitu kommenteissa (esim koodiblokeittain)
+- Featuren koodi läpäisee automaattiset testit
+
+Technical stack:
+Unity, GitHub, GitHub Actions.
+
