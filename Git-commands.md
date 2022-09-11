@@ -32,3 +32,13 @@ Luo pull request paikallisen branchin yhdistämisestä main branchiin komennolla
 
 Tällöin pull request ilmestyy heti gitlabiin, joka hyväksyttynä poistetaan.
 
+
+Jos kaikki menee metsään, etkä voi ladata muutoksia remotesta main branchiisi, voit poistaa **KAIKKI** paikalliset muutokset komennoilla:
+
+```git reset –hard```
+ja
+```git clean -fxd```
+
+Tämän jälkeen voit taas pyytää muutokset mainista komennolla ```git pull```
+
+
