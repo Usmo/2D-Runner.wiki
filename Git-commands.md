@@ -3,7 +3,9 @@ Git komentojen järjestys.
 Varmista että main on ajantasalla.
 ```git pull```
 
-Luo uusi branch ja siirry sinne, käytä nimenä pelkästään issuen numeroa esim. issue 5 olisi: ```git checkout -m 5```
+Luo uusi branch ja siirry sinne.
+**Käytä nimenä pelkästään issuen numeroa esim. issue 5 olisi:** ```git checkout -m 5```
+
 ```git checkout -b <branchname>```
 
 Tee muutokset Unityssä tai valitsemallasi koodieditorilla.
@@ -14,7 +16,7 @@ Lisää kaikki muutokset paikalliseen branchiin komennolla:
 Lisää commit messageen **issuen numero** komennolla:
 ```git commit -m "#<issuenro> Commit message"```
 
-Esimerkiksi issuelle 5, komento olisi ```git commit -m "#5 Change background color```
+**Esimerkiksi issuelle 5, komento olisi **```git commit -m "#5 Change background color```
 
 Vaihtoehtoisesti voit lisätä branchin remote repoon komennolla:
 ```git push```
