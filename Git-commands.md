@@ -16,7 +16,7 @@ Lisää kaikki muutokset paikalliseen branchiin komennolla:
 Lisää commit messageen **issuen numero** komennolla:
 ```git commit -m "#<issuenro> Commit message"```
 
-**Esimerkiksi issuelle 5, komento olisi **```git commit -m "#5 Change background color```
+**Esimerkiksi issuelle 5, komento olisi** ```git commit -m "#5 Change background color```
 
 Vaihtoehtoisesti voit lisätä branchin remote repoon komennolla:
 ```git push```
