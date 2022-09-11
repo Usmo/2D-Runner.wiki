@@ -12,7 +12,7 @@ Tässä oletetaan, että git bash tai vastaava ohjelma on asennettu, ssh-avaimet
 4. Anna komento: 
 git clone ssh git@github.com:Usmo/2D-Runner.git  **HUOM KOPIO SSH-LINKKI ÄLÄ HTTP:tä!!**
 5. Hae unity hubissa Open project-nappulalla kyseinen projektikansio. Unity luultavasti avaa kyseisen projektin automaattisesti ja hetken aikaa latailee kaikki tarvittavat kirjastot ja paketit.
-6. Ready to gouuu!
+6. Ready to gouuu! Ensimmäisellä käynnistyksellä editori ei lataa mitään sceneä, eli sellainen pitää valita Scenes kansiosta.
 7. EXTRA BONUS STEP: Lataa ja kokeile Unityn 2D esimerkkiprojektia, jotta saat pienen tarttumapinnan unityyn. Siitä voi myös myöhemmin ottaa hieman inspiraatiota omaan toteutukseen.
 Esimerkkiprojekti löytyy unity hubista: klikkaa "New Project" ja valitse 2D Platformer Microgame
 
