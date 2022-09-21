@@ -24,6 +24,8 @@ Käytetäänkö scrumia? Dailyt, sprintit, sprint reviews, sprintin kesto?
 - Mielellään kaksi dailyä viikon aikana. Voi olla joskus kolme. 9:30 keskiviikkoisin, sunnuntaisin klo 18. Dailyt käydään discordin voicechatin välityksellä ja tehdään Slackiin yhteenveto dailystä Bothan ohjeiden mukaan.
 - 2 viikon sprintit. Sprint review, sprintin jälkeen keskiviikkoisin dailyn jälkeen 9:30->
 - Featurebranchit nimetään issuenumeroiden mukaan. Merget rebase tyylillä. Katso https://www.atlassian.com/git/tutorials/merging-vs-rebasing
+- Kahdesti viikossa yhteinen aika, jolloin ollan discordissa saatavilla voice channelissa. Tiistai: 9.30-12.00 Perjantai: 9.30-12.00
+
 
 Dod:
 Mikä on meidän mielestä valmis issue? Onko unit testit tehty? Koodikatselmointi? Testaako joku muu? Onko koodi dokumentoitu hyvin? Meneekö testit läpi?
