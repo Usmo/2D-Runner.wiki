@@ -4,7 +4,7 @@ Varmista että main on ajantasalla.
 ```git pull```
 
 Luo uusi branch ja siirry sinne.
-**Käytä nimenä pelkästään issuen numeroa esim. issue 5 olisi:** ```git checkout -m 5```
+**Käytä nimenä pelkästään issuen numeroa esim. issue 5 olisi:** ```git checkout -b 5```
 
 ```git checkout -b <branchname>```
 
@@ -18,19 +18,17 @@ Lisää commit messageen **issuen numero** komennolla:
 
 **Esimerkiksi issuelle 5, komento olisi** ```git commit -m "#5 Change background color```
 
-Vaihtoehtoisesti voit lisätä branchin remote repoon komennolla:
+Voit nyt lisätä branchin remote repoon komennolla:
 ```git push```
 
-Jos käytit edellämainittua komentoa mene seuraavaksi gitlabiin ja luo pull request.
+Jos käytit edellämainittua komentoa mene seuraavaksi GitHubiin ja luo pull request.
 Lisää pull requestille reviewer, assignee ja luo request.
 
-Mikäli haluat heti commitilla luoda mergen, etkä enään palata branchiin tekemään muutoksia, siirry takaisin main branchiin komennolla:
+Voit siirtyä takaisin main branchiin komennolla:
 ```git checkout main```
 
-Luo pull request paikallisen branchin yhdistämisestä main branchiin komennolla (ilman väkäsiä):
-```git push origin <paikallinenbranch>```
-
-Tällöin pull request ilmestyy heti gitlabiin, joka hyväksyttynä poistetaan.
+Muista päivittää paikallinen repo onnistuneen mergen jälkeen:
+```git pull```
 
 
 Jos kaikki menee metsään, etkä voi ladata muutoksia remotesta main branchiisi, voit poistaa **KAIKKI** paikalliset muutokset komennoilla:
