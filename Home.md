@@ -1,8 +1,7 @@
 Welcome to the 2D-Runner wiki!
 
-Tänne tulisi wiki meidän pelistä, joka tehdään Unityn avulla.
 
-Projektin alkuasennus ohjeet:
+Projektin alkuasennus ohjeet tiimiläisille:
 
 Tässä oletetaan, että git bash tai vastaava ohjelma on asennettu, ssh-avaimet luotu ja lisätty omalle github tilille.
 
