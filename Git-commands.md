@@ -3,10 +3,8 @@ Git komentojen järjestys.
 Varmista että main on ajantasalla.
 ```git pull```
 
-Luo uusi branch ja siirry sinne.
-**Käytä nimenä pelkästään issuen numeroa esim. issue 5 olisi:** ```git checkout -b 5```
-
-```git checkout -b <branchname>```
+Luo uusi branch ja siirry sinne: ```git checkout -b <branchname>```
+**Käytä nimenä pelkästään issuen numeroa. Esim. issue 5 olisi:** ```git checkout -b 5```
 
 Tee muutokset Unityssä tai valitsemallasi koodieditorilla.
 
