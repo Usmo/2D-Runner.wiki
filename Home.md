@@ -21,6 +21,7 @@ Wow:
 - Kaksi daily-tyyppistä tapaamista viikon aikana. Klo 9:30 keskiviikkoisin ja sunnuntaisin klo 18. Dailyt käydään discordin voicechatin välityksellä ja tehdään Slackiin yhteenveto dailystä Bothan ohjeiden mukaan.
 - Sprintin kesto 2 viikkoa. Sprint review tehdään sprintin jälkeen keskiviikkoisin dailyn jälkeen 9:30->
 - Featurebranchit nimetään issuenumeroiden mukaan. Merget rebase tyylillä. Katso https://www.atlassian.com/git/tutorials/merging-vs-rebasing
+- Commit-viesteissä annetaan kyseisen issuen viite, johon commit liittyy.
 - Lisäksi kahdesti viikossa yhteinen aika, jolloin ollaan saatavilla discordin voice channelissa. Tiistaisin: klo 9.30-12.00 Perjantaisin: klo 9.30-12.00
 
 
