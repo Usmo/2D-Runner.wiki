@@ -34,3 +34,4 @@ Dod:
 Technical stack:
 Unity, GitHub, GitHub Actions.
 
+Project requirements can be found here: [Project Requirements](https://github.com/Usmo/2D-Runner/wiki/Project-Requirements)
