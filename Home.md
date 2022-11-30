@@ -1,5 +1,6 @@
 Welcome to the 2D-Runner wiki!
 
+Latest playable build can be found here: https://usmo.github.io/2D-Runner/
 
 Projektin alkuasennus ohjeet tiimiläisille:
 
